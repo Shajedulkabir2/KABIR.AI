@@ -1,2 +1,6 @@
-# KABIR.AI
-Personal AI assistant by Kabir
+KABIR.AI/
+├── Dockerfile
+├── requirements.txt
+├── backend/
+│   └── main.py
+└── ui/
